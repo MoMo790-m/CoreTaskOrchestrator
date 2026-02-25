@@ -1,6 +1,6 @@
 # CoreTaskOrchestrator
 
-CoreTaskOrchestrator (RADTO) is a high-performance C++ task orchestration engine designed to schedule, execute, and monitor large volumes of heterogeneous tasks (CPU‑bound, I/O‑bound, and network‑bound) on a resource‑constrained machine. It demonstrates advanced Object‑Oriented Design, custom Data Structures & Algorithms, and low‑level OS‑aware concurrency primitives.
+CoreTaskOrchestrator is a high-performance C++ task orchestration engine designed to schedule, execute, and monitor large volumes of heterogeneous tasks (CPU‑bound, I/O‑bound, and network‑bound) on a resource‑constrained machine. It demonstrates advanced Object‑Oriented Design, custom Data Structures & Algorithms, and low‑level OS‑aware concurrency primitives.
 
 The project is intentionally built without high‑level task frameworks to showcase mastery of core concepts such as custom heaps, DAG‑based dependency management, thread pools, backpressure, and classic design patterns (Singleton, Strategy, Observer).
 
