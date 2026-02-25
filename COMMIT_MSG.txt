@@ -1,0 +1,4 @@
+Initial RADTO implementation.
+
+Implements resource-aware distributed task orchestrator with custom heap, DAG-based dependencies, thread pool scheduler, and stress test.
+
